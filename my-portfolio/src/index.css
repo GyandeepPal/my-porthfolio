@@ -1,0 +1,13 @@
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #080b18;
+}
+
+button,
+a {
+  font-family: inherit;
+}
