@@ -3,7 +3,7 @@ function Hero() {
   return (
     <section className="hero" id="home">
       <div className="hero-content">
-        <span className="hero-badge">👋 Hello, I'm</span>
+        <span className="hero-badge">Hello, I'm</span>
 
         <h1>
           Gyan Deep <span>Pal</span>
@@ -19,11 +19,11 @@ function Hero() {
 
         <div className="hero-buttons">
           <a href="#projects" className="primary-btn">
-            View Projects ↗
+            View Projects
           </a>
 
           <a href="#contact" className="secondary-btn">
-            Contact Me ↓
+            Contact Me
           </a>
         </div>
 
@@ -33,7 +33,7 @@ function Hero() {
             target="_blank"
             rel="noreferrer"
           >
-            GitHub ↗
+            GitHub
           </a>
 
           <a
@@ -41,7 +41,7 @@ function Hero() {
             target="_blank"
             rel="noreferrer"
           >
-            LinkedIn ↗
+            LinkedIn 
           </a>
         </div>
       </div>
@@ -51,7 +51,7 @@ function Hero() {
 
         <div className="profile-circle">
           <img src="/profile.png" alt="Gyan Deep Pal" />
-          <p>Developer</p>
+          
         </div>
 
         <div className="floating-code">&lt;/&gt;</div>

@@ -27,7 +27,7 @@ function Navbar() {
         download
         className="resume-btn"
       >
-        Download Resume ↓
+        Download Resume
       </a>    </nav>
   );
 }

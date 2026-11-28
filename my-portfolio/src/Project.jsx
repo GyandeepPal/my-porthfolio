@@ -48,7 +48,7 @@ function Projects() {
                         <p className="project-tech">{project.tech}</p>
 
                         <a href="#" className="project-link">
-                            View Project ↗
+                            View Project 
                         </a>
                     </div>
                 ))}

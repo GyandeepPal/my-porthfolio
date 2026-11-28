@@ -9,7 +9,7 @@ function Footer() {
 
       <div className="footer-links">
         <a href="https://github.com/GyandeepPal" target="_blank" rel="noreferrer">
-          GitHub ↗
+          GitHub
         </a>
 
         <a
@@ -17,10 +17,10 @@ function Footer() {
           target="_blank"
           rel="noreferrer"
         >
-          LinkedIn ↗
+          LinkedIn
         </a>
 
-        <a href="#home">Back to Top ↑</a>
+        <a href="#home">Back to Top </a>
       </div>
 
       <div className="footer-bottom">
