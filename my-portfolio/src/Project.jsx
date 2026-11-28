@@ -30,7 +30,7 @@ function Projects() {
         <section className="projects" id="projects">
             <div className="section-heading">
                 <span>MY WORK</span>
-                <h2>Featured <span>Projects</span></h2>
+                <h2>Featured <span id="Projects">Projects</span></h2>
                 <p>Some projects I have built while learning development.</p>
             </div>
 

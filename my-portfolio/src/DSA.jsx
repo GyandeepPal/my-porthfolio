@@ -12,8 +12,8 @@ function DSA() {
   return (
     <section className="dsa" id="dsa">
       <div className="section-heading">
-        <span>PROBLEM SOLVING</span>
-        <h2>My <span>DSA Journey</span></h2>
+        <span >PROBLEM SOLVING</span>
+        <h2>My <span id="Journey">DSA Journey</span></h2>
         <p>Building logical thinking through Java and daily practice.</p>
       </div>
 

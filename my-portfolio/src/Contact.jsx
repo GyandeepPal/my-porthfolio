@@ -3,7 +3,7 @@ function Contact() {
         <section className="contact" id="contact">
             <div className="section-heading">
                 <span>GET IN TOUCH</span>
-                <h2>Contact <span>Me</span></h2>
+                <h2>Contact <span id="Me">Me</span></h2>
                 <p>Let's connect and build something amazing together.</p>
             </div>
 

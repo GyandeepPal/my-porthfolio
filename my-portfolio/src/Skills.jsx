@@ -15,7 +15,7 @@ function Skills() {
       <div className="section-heading">
         <span>MY TECH STACK</span>
         <h2>
-          My <span>Skills</span>
+          My <span id="Skill">Skills</span>
         </h2>
         <p>Technologies I use and am currently learning.</p>
       </div>

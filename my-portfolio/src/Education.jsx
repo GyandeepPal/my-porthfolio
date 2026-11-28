@@ -3,7 +3,7 @@ function Education() {
     <section className="education" id="education">
       <div className="section-heading">
         <span>MY BACKGROUND</span>
-        <h2>Education & <span>Certifications</span></h2>
+        <h2>Education & <span id="Certifications">Certifications</span></h2>
         <p>My academic background and learning achievements.</p>
       </div>
 
