@@ -10,19 +10,19 @@ function Projects() {
         },
         {
             title: "Weather App",
-            description: "A weather application that fetches weather data using an API.",
+            description: "A weather application that fetches real-time weather data using an API.",
             tech: "React, API, CSS",
             icon: "🌦️",
             github: "https://github.com/GyandeepPal/Weather-App-cpy",
-            demo: "https://gyanweather.netlify.app/?utm_source=chatgpt.com",
+            demo: "https://gyanweather.netlify.app/",
         },
         {
-            title: "E-Commerce UI",
-            description: "A responsive e-commerce interface inspired by modern online stores.",
+            title: "E-Commerce Website",
+            description: "A responsive e-commerce web application featuring a modern shopping interface and user-friendly design.",
             tech: "React, CSS",
             icon: "🛒",
             github: "https://github.com/GyandeepPal/E-commers",
-            demo: "https://e-commers-ten-sandy.vercel.app/?utm_source=chatgpt.com",
+            demo: "https://e-commers-ten-sandy.vercel.app/",
         },
     ];
 
@@ -48,7 +48,7 @@ function Projects() {
                         <p className="project-tech">{project.tech}</p>
 
                         <a href="#" className="project-link">
-                            View Project 
+                            View Project
                         </a>
                     </div>
                 ))}
