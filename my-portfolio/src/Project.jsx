@@ -13,16 +13,16 @@ function Projects() {
             description: "A weather application that fetches weather data using an API.",
             tech: "React, API, CSS",
             icon: "🌦️",
-            github: "YOUR_WEATHER_REPO_LINK",
-            demo: "",
+            github: "https://github.com/GyandeepPal/Weather-App-cpy",
+            demo: "https://gyanweather.netlify.app/?utm_source=chatgpt.com",
         },
         {
             title: "E-Commerce UI",
             description: "A responsive e-commerce interface inspired by modern online stores.",
             tech: "React, CSS",
             icon: "🛒",
-            github: "YOUR_ECOMMERCE_REPO_LINK",
-            demo: "",
+            github: "https://github.com/GyandeepPal/E-commers",
+            demo: "https://e-commers-ten-sandy.vercel.app/?utm_source=chatgpt.com",
         },
     ];
 
