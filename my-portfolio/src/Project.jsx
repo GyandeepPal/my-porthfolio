@@ -1,3 +1,4 @@
+
 function Projects() {
     const projects = [
         {
@@ -47,9 +48,29 @@ function Projects() {
 
                         <p className="project-tech">{project.tech}</p>
 
-                        <a href="#" className="project-link">
-                            View Project
-                        </a>
+                        <div className="project-links">
+                            {project.github !== "YOUR_TODO_REPO_LINK" && (
+                                <a
+                                    href={project.github}
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    className="project-link"
+                                >
+                                    GitHub
+                                </a>
+                            )}
+
+                            {project.demo && (
+                                <a
+                                    href={project.demo}
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    className="project-link"
+                                >
+                                    Live Demo
+                                </a>
+                            )}
+                        </div>
                     </div>
                 ))}
             </div>
